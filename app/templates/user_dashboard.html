@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}User Dashboard{% endblock %}
+
+{% block content %}
+<h1>User Dashboard</h1>
+<p>Welcome, {{ session.get('user') }}!</p>
+<p>Your bio: {{ session.get('bio') or 'No bio set.' }}</p>
+{% endblock %}

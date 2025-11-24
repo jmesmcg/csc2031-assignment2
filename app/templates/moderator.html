@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}Moderator Panel{% endblock %}
+
+{% block content %}
+<h1>Moderator Panel</h1>
+<p>Welcome, {{ session.get('user') }}!</p>
+<p>Here you can review user content.</p>
+{% endblock %}
