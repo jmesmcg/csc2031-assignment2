@@ -55,19 +55,30 @@ def logout():
 @main.route("/register", methods=["GET", "POST"])
 def register():
     form = RegisterForm()
-
     if form.validate_on_submit():
+
+        # Check for duplicate BEFORE inserting
+        existing = User.query.filter_by(username=form.username.data.lower()).first()
+        if existing:
+            flash("That email is already registered. Please use another.", "danger")
+            return render_template("register.html", form=form)
+
         user = User(
-            username=form.username.data,
+            username=form.username.data.lower(),
             role="user"
         )
         user.set_password(form.password.data)
         user.set_bio(form.bio.data)
 
-        db.session.add(user)
-        db.session.commit()
+        try:
+            db.session.add(user)
+            db.session.commit()
+        except Exception as e:
+            db.session.rollback()
+            flash("An unexpected error occurred while creating your account.", "danger")
+            return render_template("register.html", form=form)
 
-        flash("Account created! Please log in.", "success")
+        flash("Registration successful. Please log in.", "success")
         return redirect(url_for("main.login"))
 
     return render_template("register.html", form=form)
