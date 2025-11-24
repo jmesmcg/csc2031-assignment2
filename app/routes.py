@@ -3,7 +3,7 @@ from flask import Blueprint, render_template, redirect, url_for, session, flash
 from app.forms import LoginForm, RegisterForm, ChangePasswordForm
 from app.models import User
 from app import db
-from app.auth import login_required, role_required
+from .utils.auth import login_required, role_required
 
 main = Blueprint("main", __name__)
 

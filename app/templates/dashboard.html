@@ -1,20 +1,20 @@
 {% extends "base.html" %}
-
 {% block title %}Dashboard{% endblock %}
 
 {% block content %}
 <h1>Dashboard</h1>
 
-<p>Welcome, {{ session.get('user') }}!</p>
+<p>Welcome, {{ user.username }}!</p>
 
-{% if session.get('role') == 'admin' %}
-    <p><a href="{{ url_for('main.admin') }}">Go to Admin Panel</a></p>
-{% elif session.get('role') == 'moderator' %}
-    <p><a href="{{ url_for('main.moderator') }}">Go to Moderator Panel</a></p>
-{% else %}
-    <p><a href="{{ url_for('main.user_dashboard') }}">Go to User Dashboard</a></p>
+<h3>Your Bio:</h3>
+<p>{{ user.get_bio() }}</p>
+
+{% if session.get("role") == "moderator" %}
+    <p><a href="{{ url_for('main.moderator') }}">Go to Moderator Area</a></p>
 {% endif %}
 
-<p><a href="{{ url_for('main.change_password') }}">Change Password</a></p>
-<p><a href="{{ url_for('main.logout') }}">Logout</a></p>
+{% if session.get("role") == "admin" %}
+    <p><a href="{{ url_for('main.admin') }}">Go to Admin Panel</a></p>
+{% endif %}
+
 {% endblock %}
