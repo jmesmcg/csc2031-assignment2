@@ -12,9 +12,9 @@ class Config:
 
     # Prevent overly large requests (e.g., huge bio or file uploads)
     MAX_CONTENT_LENGTH = 2 * 1024 * 1024  # 2 MB
-    #SESSION_COOKIE_SECURE = False        # HTTPS only
-    #SESSION_COOKIE_HTTPONLY = False      # JS cannot access cookie
-    #SESSION_COOKIE_SAMESITE = 'Lax'
+    SESSION_COOKIE_SECURE = True        # HTTPS only
+    SESSION_COOKIE_HTTPONLY = True      # JS cannot access cookie
+    SESSION_COOKIE_SAMESITE = 'Lax'
     PERMANENT_SESSION_LIFETIME = timedelta(minutes=30)  # Auto-logout after inactivity
     SESSION_REFRESH_EACH_REQUEST = True
 

@@ -79,7 +79,13 @@ def register():
 @main.route("/dashboard")
 @login_required
 def dashboard():
-    user = User.query.get(session["user_id"])
+    user = User.query.filter_by(username=session.get("user")).first()
+
+    if user is None:
+        flash("User not found. Please log in again.", "danger")
+        session.clear()
+        return redirect(url_for("main.login"))
+
     return render_template("dashboard.html", user=user)
 
 

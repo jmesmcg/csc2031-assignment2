@@ -7,7 +7,7 @@
 <p>Welcome, {{ user.username }}!</p>
 
 <h3>Your Bio:</h3>
-<p>{{ user.get_bio() }}</p>
+<p>{{ user.get_bio() if user else '' }}</p>
 
 {% if session.get("role") == "moderator" %}
     <p><a href="{{ url_for('main.moderator') }}">Go to Moderator Area</a></p>
