@@ -1,117 +1,91 @@
-import traceback
-from flask import request, render_template, redirect, url_for, session, Blueprint, flash, abort
-from app import db
+# app/routes.py
+from flask import Blueprint, render_template, redirect, url_for, session, flash
+from app.forms import LoginForm, RegisterForm, ChangePasswordForm
 from app.models import User
-from functools import wraps
+from app import db
+from app.auth import login_required, role_required
 
 main = Blueprint("main", __name__)
 
 
-# -------------------------
-# Helper decorators
-# -------------------------
-def login_required(f):
-    @wraps(f)
-    def decorated_function(*args, **kwargs):
-        if "user" not in session:
-            flash("You must be logged in to access this page.", "error")
-            return redirect(url_for("main.login"))
-        return f(*args, **kwargs)
-
-    return decorated_function
-
-
-def role_required(role):
-    def decorator(f):
-        @wraps(f)
-        def decorated_function(*args, **kwargs):
-            if session.get("role") != role:
-                stack = "".join(traceback.format_stack(limit=25))
-                abort(403, description=f"Access denied.\n\n--- STACK (demo) ---\n{stack}")
-            return f(*args, **kwargs)
-
-        return decorated_function
-
-    return decorator
-
-
-# -------------------------
-# Public routes
-# -------------------------
+# ----------------------
+# Home
+# ----------------------
 @main.route("/")
 def home():
     return render_template("home.html")
 
 
+# ----------------------
+# Login
+# ----------------------
 @main.route("/login", methods=["GET", "POST"])
 def login():
-    if request.method == "POST":
-        username = request.form.get("username", "").strip()
-        password = request.form.get("password", "")
+    form = LoginForm()
 
-        user = User.query.filter_by(username=username).first()
-        if user and user.check_password(password):
-            # Secure session setup
-            session.clear()
+    if form.validate_on_submit():
+        user = User.query.filter_by(username=form.username.data).first()
+
+        if user and user.check_password(form.password.data):
+            session["user_id"] = user.id
             session["user"] = user.username
             session["role"] = user.role
-            session.permanent = True  # Uses PERMANENT_SESSION_LIFETIME
+            flash("Login successful!", "success")
+            return redirect(url_for("main.dashboard"))
 
-            flash("Logged in successfully!", "success")
+        flash("Invalid username or password", "danger")
 
-            # Role-based redirect
-            if user.role == "admin":
-                return redirect(url_for("main.admin"))
-            elif user.role == "moderator":
-                return redirect(url_for("main.moderator"))
-            else:
-                return redirect(url_for("main.user_dashboard"))
-        else:
-            flash("Invalid username or password.", "error")
-
-    return render_template("login.html")
+    return render_template("login.html", form=form)
 
 
+# ----------------------
+# Logout
+# ----------------------
 @main.route("/logout")
 @login_required
 def logout():
     session.clear()
-    flash("You have been logged out.", "success")
+    flash("Logged out successfully.", "info")
     return redirect(url_for("main.home"))
 
 
+# ----------------------
+# Register
+# ----------------------
 @main.route("/register", methods=["GET", "POST"])
 def register():
-    if request.method == "POST":
-        username = request.form.get("username", "").strip()
-        password = request.form.get("password", "")
-        bio = request.form.get("bio", "").strip()
-        role = "user"  # All new registrations are users
+    form = RegisterForm()
 
-        if User.query.filter_by(username=username).first():
-            flash("Username already exists.", "error")
-            return render_template("register.html")
+    if form.validate_on_submit():
+        user = User(
+            username=form.username.data,
+            role="user"
+        )
+        user.set_password(form.password.data)
+        user.set_bio(form.bio.data)
 
-        user = User(username=username, password=password, role=role, bio=bio)
         db.session.add(user)
         db.session.commit()
 
-        flash("Registration successful! You can now log in.", "success")
+        flash("Account created! Please log in.", "success")
         return redirect(url_for("main.login"))
 
-    return render_template("register.html")
+    return render_template("register.html", form=form)
 
 
-# -------------------------
-# Role-based routes
-# -------------------------
-@main.route("/admin-panel")
+# ----------------------
+# Dashboard
+# ----------------------
+@main.route("/dashboard")
 @login_required
-@role_required("admin")
-def admin():
-    return render_template("admin.html")
+def dashboard():
+    user = User.query.get(session["user_id"])
+    return render_template("dashboard.html", user=user)
 
 
+# ----------------------
+# Moderator
+# ----------------------
 @main.route("/moderator")
 @login_required
 @role_required("moderator")
@@ -119,54 +93,38 @@ def moderator():
     return render_template("moderator.html")
 
 
-@main.route("/user-dashboard")
+# ----------------------
+# Admin
+# ----------------------
+@main.route("/admin")
 @login_required
-@role_required("user")
-def user_dashboard():
-    return render_template("user_dashboard.html")
+@role_required("admin")
+def admin():
+    users = User.query.all()
+    return render_template("admin.html", users=users)
 
 
-# -------------------------
-# Dashboard redirect
-# -------------------------
-@main.route("/dashboard")
-@login_required
-def dashboard():
-    """Redirect user to role-specific dashboard."""
-    role = session.get("role")
-    if role == "admin":
-        return redirect(url_for("main.admin"))
-    elif role == "moderator":
-        return redirect(url_for("main.moderator"))
-    else:
-        return redirect(url_for("main.user_dashboard"))
-
-
-# -------------------------
-# Change password
-# -------------------------
+# ----------------------
+# Change Password
+# ----------------------
 @main.route("/change-password", methods=["GET", "POST"])
 @login_required
 def change_password():
-    username = session.get("user")
+    form = ChangePasswordForm()
+    user = User.query.get(session["user_id"])
 
-    if request.method == "POST":
-        current_password = request.form.get("current_password", "")
-        new_password = request.form.get("new_password", "")
+    if form.validate_on_submit():
 
-        user = User.query.filter_by(username=username).first()
-        if not user or not user.check_password(current_password):
-            flash("Current password is incorrect.", "error")
-            return render_template("change_password.html")
+        # Check existing password
+        if not user.check_password(form.current_password.data):
+            flash("Current password is incorrect.", "danger")
+            return render_template("change_password.html", form=form)
 
-        if current_password == new_password:
-            flash("New password must be different from current password.", "error")
-            return render_template("change_password.html")
-
-        user.set_password(new_password)
+        # Set new password
+        user.set_password(form.new_password.data)
         db.session.commit()
 
-        flash("Password changed successfully.", "success")
+        flash("Password updated successfully!", "success")
         return redirect(url_for("main.dashboard"))
 
-    return render_template("change_password.html")
+    return render_template("change_password.html", form=form)
