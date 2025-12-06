@@ -1,0 +1,643 @@
+2025-12-05 20:43:37,916 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 20:43:38,174 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 20:43:38,422 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 20:43:41,448 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 20:43:41,772 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 20:43:42,051 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 20:49:34,511 [INFO] New user registered: test@example.com from IP 127.0.0.1
+2025-12-05 20:49:52,533 [INFO] Login successful for user=test@example.com from IP 127.0.0.1
+2025-12-05 20:50:06,671 [INFO] User 'test@example.com' logged out from IP 127.0.0.1
+2025-12-05 20:50:51,099 [INFO] New user registered: test1@example.com from IP 127.0.0.1
+2025-12-05 20:51:05,317 [INFO] Login successful for user=test1@example.com from IP 127.0.0.1
+2025-12-05 21:01:35,142 [INFO] New user registered: test2@example.com from IP 127.0.0.1
+2025-12-05 21:01:50,449 [INFO] Login successful for user=test2@example.com from IP 127.0.0.1
+2025-12-05 21:05:32,094 [INFO] User 'test2@example.com' changed password successfully from IP 127.0.0.1
+2025-12-05 21:06:12,370 [INFO] User 'test2@example.com' changed password successfully from IP 127.0.0.1
+2025-12-05 21:14:52,126 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 21:14:52,379 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 21:14:52,636 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 21:15:30,120 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 21:15:30,373 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 21:15:30,633 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 21:15:33,182 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 21:15:34,006 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 21:15:34,250 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 21:16:29,417 [WARNING] Invalid session for username test2@example.com at /user-dashboard from IP 127.0.0.1
+2025-12-05 21:16:52,203 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 21:16:53,594 [WARNING] Unauthorized access attempt to /change-password from IP 127.0.0.1
+2025-12-05 21:17:18,974 [INFO] Login successful for user=mod1@email.com from IP 127.0.0.1
+2025-12-05 21:17:24,524 [WARNING] Access denied for user=mod1@email.com role=moderator to route /admin-panel from IP 127.0.0.1
+2025-12-05 21:17:26,116 [WARNING] Access denied for user=mod1@email.com role=moderator to route /user-dashboard from IP 127.0.0.1
+2025-12-05 22:20:48,896 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 22:20:51,021 [WARNING] Unauthorized access attempt to /moderator from IP 127.0.0.1
+2025-12-05 23:13:13,091 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:13,336 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:13,574 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:14,395 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:14,395 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:14,632 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:14,632 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:14,878 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:14,878 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:15,218 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:15,218 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:15,218 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:15,492 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:15,492 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:15,492 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:15,740 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:15,740 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:15,740 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:16,088 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,088 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,088 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,088 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,334 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:16,334 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:16,334 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:16,334 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:16,584 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:16,584 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:16,584 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:16,584 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:16,943 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,943 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,943 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,943 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:16,943 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,204 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:17,204 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:17,204 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:17,204 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:17,204 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:17,448 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:17,448 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:17,448 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:17,448 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:17,448 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:17,778 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,023 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,280 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,682 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:18,953 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,219 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,561 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:19,808 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,054 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:20,325 [INFO] New user registered: validuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,492 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,740 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:21,986 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,257 [INFO] New user registered: loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,529 [INFO] Login successful for user=loginuser@email.com from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,555 [INFO] User 'loginuser@email.com' logged out from IP 127.0.0.1
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:22,865 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,116 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,369 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,672 [INFO] New user registered: changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:23,942 [INFO] Login successful for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,214 [WARNING] Failed password change attempt for user=changepass@email.com from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:24,737 [INFO] User 'changepass@email.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,052 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,322 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,578 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:25,868 [INFO] New user registered: fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:13:26,132 [INFO] Login successful for user=fixation@email.com from IP 127.0.0.1
+2025-12-05 23:14:08,309 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:08,550 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:08,788 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:09,680 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:09,680 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:09,930 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:09,930 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:10,222 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:10,222 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:10,753 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:10,753 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:10,753 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:11,011 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,011 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,011 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,261 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:11,261 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:11,261 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:11,595 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:11,595 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:11,595 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:11,595 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:11,833 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,833 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,833 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:11,833 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:12,066 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:12,066 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:12,066 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:12,066 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:12,374 [INFO] New user registered: user@example.com from IP 127.0.0.1
+2025-12-05 23:14:12,374 [INFO] New user registered: user@example.com from IP 127.0.0.1
+2025-12-05 23:14:12,374 [INFO] New user registered: user@example.com from IP 127.0.0.1
+2025-12-05 23:14:12,374 [INFO] New user registered: user@example.com from IP 127.0.0.1
+2025-12-05 23:14:12,938 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:12,938 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:12,938 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:12,938 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:12,938 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:13,182 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:13,182 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:13,182 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:13,182 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:13,182 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:13,429 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:13,429 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:13,429 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:13,429 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:13,429 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:13,709 [INFO] New user registered: xss@test.com from IP 127.0.0.1
+2025-12-05 23:14:13,709 [INFO] New user registered: xss@test.com from IP 127.0.0.1
+2025-12-05 23:14:13,709 [INFO] New user registered: xss@test.com from IP 127.0.0.1
+2025-12-05 23:14:13,709 [INFO] New user registered: xss@test.com from IP 127.0.0.1
+2025-12-05 23:14:13,709 [INFO] New user registered: xss@test.com from IP 127.0.0.1
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,018 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,273 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,515 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:14,894 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,202 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:15,540 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,026 [INFO] New user registered: login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,296 [WARNING] Login failed for username=login@test.com from IP 127.0.0.1
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,575 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:16,819 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,125 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,393 [INFO] New user registered: login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,650 [INFO] Login successful for user=login2@test.com from IP 127.0.0.1
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:17,946 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,191 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,452 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,724 [INFO] New user registered: changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:18,975 [INFO] Login successful for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,228 [WARNING] Failed password change attempt for user=changepass@test.com from IP 127.0.0.1
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,547 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:19,798 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,041 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,295 [INFO] New user registered: changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:20,562 [INFO] Login successful for user=changepass2@test.com from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,048 [INFO] User 'changepass2@test.com' changed password successfully from IP 127.0.0.1
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,584 [INFO] Created user 'user1@email.com' with role 'user'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:21,829 [INFO] Created user 'mod1@email.com' with role 'moderator'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,077 [INFO] Created user 'admin1@email.com' with role 'admin'
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,144 [WARNING] Login failed for username=user@test.com from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1
+2025-12-05 23:14:22,168 [WARNING] Unauthorized access attempt to /admin-panel from IP 127.0.0.1

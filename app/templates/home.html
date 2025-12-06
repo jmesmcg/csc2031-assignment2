@@ -1,15 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Home{% endblock %}
-
 {% block content %}
-<h1>Welcome to the Secure Flask Application</h1>
-
-<p>This application demonstrates secure authentication, role-based access control, encryption, CSP, CSRF protection, and more.</p>
-
-{% if not session.get("user") %}
-    <a href="{{ url_for('main.login') }}" class="btn">Login</a>
-    <a href="{{ url_for('main.register') }}" class="btn">Register</a>
-{% else %}
-    <a href="{{ url_for('main.dashboard') }}" class="btn">Go to Dashboard</a>
-{% endif %}
+<h1>Home</h1>
+<p>Welcome to the sample Flask app.</p>
 {% endblock %}

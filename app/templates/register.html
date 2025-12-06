@@ -1,23 +1,39 @@
 {% extends "base.html" %}
-
+{% block title %}Register{% endblock %}
 {% block content %}
 <h1>Register</h1>
 
-<form method="POST">
+{% with messages = get_flashed_messages(with_categories=true) %}
+{% if messages %}
+    {% for category, message in messages %}
+        <p class="text-{{ 'danger' if category == 'error' else 'success' }}">{{ message|e }}</p>
+    {% endfor %}
+{% endif %}
+{% endwith %}
+<form method="POST" novalidate>
     {{ form.hidden_tag() }}
-
-    <label>Email:</label>
-    {{ form.username }}
-
-    <label>Password:</label>
-    {{ form.password }}
-
-    <label>Confirm Password:</label>
-    {{ form.confirm_password }}
-
-    <label>Bio:</label>
-    {{ form.bio }}
-
-    <button type="submit">Register</button>
+    <div>
+        {{ form.username.label }}<br>
+        {{ form.username(size=32) }}
+            {% for err in form.username.errors %}
+        <p class="text-danger">{{ err }}</p>
+    {% endfor %}
+    </div>
+    <div>
+        {{ form.password.label }}<br>
+        {{ form.password() }}
+            {% for err in form.password.errors %}
+        <p class="text-danger">{{ err }}</p>
+    {% endfor %}
+    </div>
+    <div>
+        {{ form.bio.label }}<br>
+        {{ form.bio(rows=3, cols=40) }}
+            {% for err in form.bio.errors %}
+        <p class="text-danger">{{ err }}</p>
+    {% endfor %}
+    </div>
+    <div>{{ form.submit() }}</div>
 </form>
+
 {% endblock %}

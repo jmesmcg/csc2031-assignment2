@@ -1,20 +1,26 @@
 {% extends "base.html" %}
 {% block title %}Dashboard{% endblock %}
-
 {% block content %}
-<h1>Dashboard</h1>
+<h1>Welcome, {{ username|e }}!</h1>
 
-<p>Welcome, {{ user.username }}!</p>
-
-<h3>Your Bio:</h3>
-<p>{{ user.get_bio() if user else '' }}</p>
-
-{% if session.get("role") == "moderator" %}
-    <p><a href="{{ url_for('main.moderator') }}">Go to Moderator Area</a></p>
+{% with messages = get_flashed_messages(with_categories=true) %}
+{% if messages %}
+    {% for category, message in messages %}
+        <p class="text-{{ 'danger' if category == 'error' else 'success' }}">{{ message|e }}</p>
+    {% endfor %}
 {% endif %}
+{% endwith %}
 
-{% if session.get("role") == "admin" %}
-    <p><a href="{{ url_for('main.admin') }}">Go to Admin Panel</a></p>
-{% endif %}
+<p>This is your dashboard.</p>
+<p><b>Bio:</b> {{ bio|e }}</p>
 
+<button id="greet-btn" class="btn btn-success" data-username="{{ username|e }}">
+    Greet Me
+</button>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+{# External JS handles events; no inline JS with user input #}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
 {% endblock %}

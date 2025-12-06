@@ -1,147 +1,208 @@
-# app/routes.py
-from flask import Blueprint, render_template, redirect, url_for, session, flash
-from app.forms import LoginForm, RegisterForm, ChangePasswordForm
-from app.models import User
+import functools
+import uuid
+
+from flask import request, render_template, redirect, url_for, session, Blueprint, flash, abort, g, current_app
+
+from app.forms import LoginForm, RegistrationForm, ChangePasswordForm
+from app.validate import validate_username, validate_bio, validate_strong_password, decrypt_bio, encrypt_bio
+from werkzeug.security import check_password_hash, generate_password_hash
 from app import db
-from .utils.auth import login_required, role_required
+from app.models import User
 
-main = Blueprint("main", __name__)
+main = Blueprint('main', __name__)
+
+def login_required(f):
+    #Decorator to make sure the user is logged in and the session matches a real user
+    @functools.wraps(f)
+    def wrapped(*args, **kwargs):
+        username = session.get('user')
+        if not username:
+            flash('Please log in to access this page', 'error')
+            current_app.logger.warning(f"Unauthorized access attempt to {request.path} from IP {request.remote_addr}")
+            return redirect(url_for('main.login'))
+
+        #Re-load the user from the DB each request
+        user = User.query.filter_by(username=username).first()
+        if not user:
+            #Invalid session state
+            session.clear()
+            flash('Session invalid. Please log in again.', 'error')
+            current_app.logger.warning(f"Invalid session for username {username} at {request.path} from IP {request.remote_addr}")
+            return redirect(url_for('main.login'))
+
+        #Attach to flask.g for route handlers to use safely
+        g.current_user = user
+        return f(*args, **kwargs)
+    return wrapped
 
 
-# ----------------------
-# Home
-# ----------------------
-@main.route("/")
+def roles_required(*allowed_roles):
+    #Decorator to ensure the current user has one of the allowed roles.
+    def decorator(f):
+        @functools.wraps(f)
+        @login_required
+        def wrapped(*args, **kwargs):
+            user = getattr(g, 'current_user', None)
+            #only allow access if the role matches one of the allowed
+            if user is None or user.role not in allowed_roles:
+                current_app.logger.warning(
+                    f"Access denied for user={getattr(user, 'username', None)} role={getattr(user, 'role', None)} "
+                    f"to route {request.path} from IP {request.remote_addr}"
+                )
+                abort(403)
+            return f(*args, **kwargs)
+        return wrapped
+    return decorator
+
+@main.route('/')
 def home():
-    return render_template("home.html")
+    return render_template('home.html')
 
-
-# ----------------------
-# Login
-# ----------------------
-@main.route("/login", methods=["GET", "POST"])
+@main.route('/login', methods=['GET', 'POST'])
 def login():
     form = LoginForm()
-
     if form.validate_on_submit():
-        user = User.query.filter_by(username=form.username.data).first()
+        username = form.username.data.strip()
+        password = form.password.data
 
-        if user and user.check_password(form.password.data):
-            session["user_id"] = user.id
-            session["user"] = user.username
-            session["role"] = user.role
-            flash("Login successful!", "success")
-            return redirect(url_for("main.dashboard"))
+        # Validate username format
+        valid, msg = validate_username(username)
+        if not valid:
+            flash(msg, 'error')
+            current_app.logger.warning(f"Login failed: invalid username format '{username}' from IP {request.remote_addr}")
+            return render_template('login.html')
 
-        flash("Invalid username or password", "danger")
+        user = User.query.filter_by(username=username).first()
+        pepper = current_app.config.get('PASSWORD_PEPPER', '')
+        if user and check_password_hash(user.password, password + pepper):
+            session.clear()
+            session['_id'] = str(uuid.uuid4())
+            session['user'] = user.username
+            session['role'] = user.role
+            try:
+                session['bio'] = decrypt_bio(user.bio)
+            except Exception:
+                session['bio'] = "[bio unavailable]"
+            flash('Login successful!', 'success')
+            current_app.logger.info(f"Login successful for user={user.username} from IP {request.remote_addr}")
+            return redirect(url_for('main.dashboard'))
+        else:
+            flash('Invalid username or password', 'error')
+            current_app.logger.warning(f"Login failed for username={username} from IP {request.remote_addr}")
 
-    return render_template("login.html", form=form)
+    return render_template('login.html', form=form)
 
-
-# ----------------------
-# Logout
-# ----------------------
-@main.route("/logout")
-@login_required
+@main.route('/logout')
 def logout():
+    username = session.get('user')
     session.clear()
-    flash("Logged out successfully.", "info")
-    return redirect(url_for("main.home"))
+    flash('logged out.', 'success')
+    current_app.logger.info(f"User '{username}' logged out from IP {request.remote_addr}")
+    return redirect(url_for('main.home'))
 
-
-# ----------------------
-# Register
-# ----------------------
-@main.route("/register", methods=["GET", "POST"])
-def register():
-    form = RegisterForm()
-    if form.validate_on_submit():
-
-        # Check for duplicate BEFORE inserting
-        existing = User.query.filter_by(username=form.username.data.lower()).first()
-        if existing:
-            flash("That email is already registered. Please use another.", "danger")
-            return render_template("register.html", form=form)
-
-        user = User(
-            username=form.username.data.lower(),
-            role="user"
-        )
-        user.set_password(form.password.data)
-        user.set_bio(form.bio.data)
-
-        try:
-            db.session.add(user)
-            db.session.commit()
-        except Exception as e:
-            db.session.rollback()
-            flash("An unexpected error occurred while creating your account.", "danger")
-            return render_template("register.html", form=form)
-
-        flash("Registration successful. Please log in.", "success")
-        return redirect(url_for("main.login"))
-
-    return render_template("register.html", form=form)
-
-
-# ----------------------
-# Dashboard
-# ----------------------
-@main.route("/dashboard")
+@main.route('/dashboard')
 @login_required
 def dashboard():
-    user = User.query.filter_by(username=session.get("user")).first()
+    user = g.current_user
+    #decrypt bio for display use safe fallback if decryption fails
+    try:
+        bio = decrypt_bio(user.bio)
+    except Exception:
+        bio = "[bio unavailable]"
+    return render_template('dashboard.html', username=user.username, bio=bio)
 
-    if user is None:
-        flash("User not found. Please log in again.", "danger")
-        session.clear()
-        return redirect(url_for("main.login"))
+@main.route('/register', methods=['GET', 'POST'])
+def register():
+    form = RegistrationForm()
+    if form.validate_on_submit():
+        pepper = current_app.config.get('PASSWORD_PEPPER', '')
+        hashed_pw = generate_password_hash(form.password.data + pepper)
 
-    return render_template("dashboard.html", user=user)
+        #sanitize and encrypt bio
+        valid, sanitized = validate_bio(form.bio.data)
+        if not valid:
+            flash(sanitized, 'error')
+            current_app.logger.warning(f"Registration failed for username={form.username.data} from IP {request.remote_addr}: invalid bio")
+            return render_template('register.html', form=form)
 
+        try:
+            enc_bio = encrypt_bio(sanitized)
+        except RuntimeError:
+            #encryption not configured
+            enc_bio = sanitized
+        new_user = User(
+            username=form.username.data.strip(),
+            password=hashed_pw,
+            role='user',
+            bio=enc_bio
+        )
 
-# ----------------------
-# Moderator
-# ----------------------
-@main.route("/moderator")
-@login_required
-@role_required("moderator")
-def moderator():
-    return render_template("moderator.html")
+        db.session.add(new_user)
+        db.session.commit()
+        flash("Registration successful!", "success")
+        current_app.logger.info(f"New user registered: {new_user.username} from IP {request.remote_addr}")
+        return redirect(url_for('main.login'))
 
+    return render_template('register.html', form=form)
 
-# ----------------------
-# Admin
-# ----------------------
-@main.route("/admin")
-@login_required
-@role_required("admin")
+@main.route('/admin-panel')
+@roles_required('admin')
 def admin():
-    users = User.query.all()
-    return render_template("admin.html", users=users)
+    #Only an admin will reach this point
+    return render_template('admin.html')
+
+@main.route('/moderator')
+@roles_required('moderator')
+def moderator():
+    #Only a moderator will reach this point
+    return render_template('moderator.html')
+
+@main.route('/user-dashboard')
+@roles_required('user')
+def user_dashboard():
+    #Ensure user can only access their own dashboard
+    user = g.current_user
+    return render_template('user_dashboard.html', username=user.username)
 
 
-# ----------------------
-# Change Password
-# ----------------------
-@main.route("/change-password", methods=["GET", "POST"])
+@main.route('/change-password', methods=['GET', 'POST'])
 @login_required
 def change_password():
-    form = ChangePasswordForm()
-    user = User.query.get(session["user_id"])
-
+    user = g.current_user
+    form = ChangePasswordForm(username=user.username)
     if form.validate_on_submit():
+        pepper = current_app.config.get('PASSWORD_PEPPER', '')
+        if not check_password_hash(user.password, form.current_password.data + pepper):
+            flash('Current password is incorrect', 'error')
+            current_app.logger.warning(f"Failed password change attempt for user={user.username} from IP {request.remote_addr}")
+        else:
+            valid, msg = validate_strong_password(form.new_password.data, username=user.username)
+            if not valid:
+                flash(msg, 'error')
+                current_app.logger.warning(f"Failed password change for user={user.username} from IP {request.remote_addr}: {msg}")
+            else:
+                user.password = generate_password_hash(form.new_password.data + pepper)
+                db.session.commit()
+                flash('Password changed successfully', 'success')
+                current_app.logger.info(f"User '{user.username}' changed password successfully from IP {request.remote_addr}")
+                return redirect(url_for('main.dashboard'))
+    return render_template('change_password.html', form=form)
 
-        # Check existing password
-        if not user.check_password(form.current_password.data):
-            flash("Current password is incorrect.", "danger")
-            return render_template("change_password.html", form=form)
+@main.app_errorhandler(403)
+def forbidden(e):
+    return render_template('403.html', message=getattr(e, 'description', 'Forbidden')), 403
 
-        # Set new password
-        user.set_password(form.new_password.data)
-        db.session.commit()
 
-        flash("Password updated successfully!", "success")
-        return redirect(url_for("main.dashboard"))
+@main.app_errorhandler(404)
+def not_found(e):
+    return render_template('404.html'), 404
 
-    return render_template("change_password.html", form=form)
+@main.app_errorhandler(400)
+def bad_request(e):
+    current_app.logger.warning(f"400 Bad Request at {request.path} from IP {request.remote_addr}")
+    return render_template("400.html"), 400
+
+@main.app_errorhandler(500)
+def internal_error(e):
+    current_app.logger.error(f"500 Internal Server Error at {request.path} from IP {request.remote_addr}: {e}")
+    return render_template("500.html"), 500

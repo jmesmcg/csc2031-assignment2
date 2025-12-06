@@ -1,6 +1,11 @@
 Flask
-Flask-SQLAlchemy
-Werkzeug
-bleach
 Flask-WTF
+WTForms
+Flask-SQLAlchemy
+SQLAlchemy
+cryptography
+Werkzeug
+passlib
+itsdangerous
 email-validator
+python-dotenv

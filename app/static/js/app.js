@@ -1,17 +1,21 @@
-// Minimal JS skeleton
-// All inline scripts must use CSP nonce in templates
+function showWelcome(name) {
+  if (typeof Swal === 'undefined') {
+    console.error('SweetAlert2 not loaded');
+    return;
+  }
+  Swal.fire({
+    title: 'Welcome!',
+    text: `Hello, ${name}`,
+    icon: 'success'
+  });
+}
 
-document.addEventListener("DOMContentLoaded", function() {
-    console.log("Secure Flask App initialized.");
-
-    // Example: simple Greet Me button functionality
-    const greetBtn = document.getElementById("greetBtn");
-    if (greetBtn) {
-        greetBtn.addEventListener("click", function() {
-            const name = prompt("Enter your name:");
-            if (name) {
-                alert(`Hello, ${name}! Welcome to the Secure Flask App.`);
-            }
-        });
-    }
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('greet-btn');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.username || 'there';
+      showWelcome(name);
+    });
+  }
 });
